@@ -1,10 +1,3 @@
-Welcome to the Midden wiki!
+The purpose of this wiki is to provide functional guideline for using Midden.
 
-## Deploying the Editor and the Catalog using:
-
-* Github Pages
-
-## Running the Crawler
-
-* Windows
-
+[todo: provide overview of pages]
