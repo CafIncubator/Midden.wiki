@@ -1,5 +1,5 @@
-The purpose of this wiki is to provide functional guideline for using Midden.
+# Getting started
 
-[todo: provide overview of pages]
+... overview of Midden ...
 
-See Pages links over there --->
+... discuss steps for getting started; determine data organization, install Midden, configuration, create your first Midden file, setup CLI, updating your catalog. Provide links to Pages for details.
