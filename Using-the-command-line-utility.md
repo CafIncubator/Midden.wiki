@@ -46,9 +46,54 @@ In order to aggregate .midden files (the metadata about your datasets), the `Dat
   - `AzureDataLakeGen2`: Azure Data Lake Gen2
   - `AzureFiles`: (hopefully coming soon)
 
-## Actions
+## Commands
 
 ### collate
+
+```sh
+> .\MiddenCli.exe collate -h
+collate:
+  Create a Midden catalog file from one or more data stores.
+
+Usage:
+  MiddenCli collate [options]
+
+Options:
+  -d, --datastores <datastores>    List of names of data stores to crawl
+  -s, --silent                     Runs in silent mode without user prompt.
+  -o, --outdir <outdir>            Directory to write the catalog.json file.
+  -?, -h, --help                   Show help and usage information
+```
+
+The following is an example of a `configuration.json` file that shows the required fields for each `DataStore`
+
+```json
+{
+  "DataStores": [
+    {
+      "Name": "Scratch",
+      "Type": "GoogleWorkspaceSharedDrive",
+      "ClientId": "{clientId}",
+      "ClientSecret": "{clientSecret}",
+      "ApplicationName": "{appName}"
+    },
+    {
+      "Name": "RawData",
+      "Type": "AzureDataLakeGen2",
+      "TenantId": "{tenantId}",
+      "AccountName": "{StorageAccountName}",
+      "ClientId": "{clientId}",
+      "ClientSecret": "{clientSecret}",
+      "AzureFileSystemName": "{containerName}"
+    },
+    {
+      "Name": "LocalPath",
+      "Type": "LocalFileSystem",
+      "LocalPath": "C:\\Path\\To\\Projects"
+    }
+  ]
+}
+```
 
 #### Configure local or mounted directory
 
