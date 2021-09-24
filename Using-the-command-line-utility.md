@@ -38,9 +38,13 @@ In order to aggregate .midden files (the metadata about your datasets), the `Dat
 
 - `Name`: The name that you wish to refer to your data store. This will show up in the dataset "Path" field in the Catalog
 - `Type`: This is the type of the data store. The following are supported:
-  - `LocalFileSystem`
-  - `GoogleWorkspaceSharedDrive`
-  - `AzureDataLakeGen2`
+  - `LocalFileSystem`: A file system local to `MiddenCli`
+  - `GoogleWorkspaceSharedDrive`: Shared drives on Google Workspaces.
+
+    > **_NOTE:_** For free Drive support (or any other cloud storage such as Dropbox or OneDrive), use the appropriate syncing software to create a local drive then specify a `LocalFileSystem`.
+
+  - `AzureDataLakeGen2`: Azure Data Lake Gen2
+  - `AzureFiles`: (hopefully coming soon)
 
 ## Actions
 
