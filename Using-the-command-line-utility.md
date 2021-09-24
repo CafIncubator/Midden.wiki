@@ -2,16 +2,45 @@
 
 Midden.Cli is a cross-platform command-line utility that runs on Windows, Mac, and Linux. The primary function of the tool is to aggregate all of the .midden files from various data stores and generate a catalog.json file that is used to populate the web tools (Catalog and Insights pages).
 
-## Downloading/installation
+## Downloading
 
 The tool can be downloaded from Github [here](https://github.com/CafIncubator/Midden/tree/main/Caf.Midden.Cli/Publish). It can also be built by cloning this repository and running BUILD.bat in the Caf.Midden.Cli folder. 
 
 Generating an executable for a platform that is not currently supported can be done by editing the BUILD.bat file as well. See the documentation on [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) for more details.
 
+## Setup
+
+Midden.Cli does not need to be installed. It runs as a standalone executable. Simply place the `MiddenCli` file in a location that it can be executed.
+
+## Basic interaction
+
+The simplest way to run `MiddenCli` is through a terminal such as Windows CMD, Windows Terminal, MacOS/Linux bash, etc. The tool works by calling the executable and specifying a command and associated options.
+
+For example, the following shows the executable being called using Powershell with a default command (none) and the help option:
+
+```sh
+> .\MiddenCli.exe -h
+```
 
 ## Configuration
 
-... Overview of data stores, supported data stores
+Midden.Cli requires a configuration.json file at the same directory level as the `MiddenCli` executable for many of its functions. To generate this file run the `setup` command:
+
+```sh
+> .\MiddenCli setup
+```
+
+This will generate a `configuration.json` file at the same level as the executable.
+
+Currently the `configuration.json` file needs to be edited manually. 
+
+In order to aggregate .midden files (the metadata about your datasets), the `DataStores` field needs to be populated with one or more `DataStore` JSON objects. A `DataStore` object has the following required attributes:
+
+- `Name`: The name that you wish to refer to your data store. This will show up in the dataset "Path" field in the Catalog
+- `Type`: This is the type of the data store. The following are supported:
+  - `LocalFileSystem`
+  - `GoogleWorkspaceSharedDrive`
+  - `AzureDataLakeGen2`
 
 ## Actions
 
