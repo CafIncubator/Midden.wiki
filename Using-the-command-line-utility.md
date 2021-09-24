@@ -67,7 +67,7 @@ Options:
 
 The following is an example of a `configuration.json` file that shows the required fields for each `DataStore`
 
-```json
+```yaml
 {
   "DataStores": [
     {
@@ -97,8 +97,32 @@ The following is an example of a `configuration.json` file that shows the requir
 
 #### Configure local or mounted directory
 
+Specify `LocalPath` to the top-most directory that contains your projects and datasets. Escape the backslashes.
+
 #### Configure Google Shared Drive
 
+> **_NOTE:_** This is a stub.
+
+Follow this: [.NET quickstart](https://developers.google.com/drive/api/v3/quickstart/dotnet)
+
 #### Configure Azure Data Lake Gen2
+
+> **_NOTE:_** This is a stub.
+
+Follow this: [Acquire a token from Azure AD for authorizing requests from a client application](https://docs.microsoft.com/en-us/azure/storage/common/storage-auth-aad-app?tabs=dotnet)
+
+### setup
+
+```sh
+❯ .\MiddenCli.exe setup -h
+setup:
+  Creates a blank 'configuration.json' file
+
+Usage:
+  MiddenCli setup [options]
+
+Options:
+  -?, -h, --help    Show help and usage information
+```
 
 ### {more actions to come; exporting catalog.json to other formats, maybe downloading files, etc.}
