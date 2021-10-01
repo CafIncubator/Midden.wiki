@@ -27,3 +27,9 @@ The Midden web tools reference two user-generated files; `app-config.json` and `
 Details of updating the `app-config.json` file using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Customizing-Midden).
 
 We will discuss updating the `catalog.json` file in later steps.
+
+## 4. Create your first metadata
+
+Hey, you have done pretty well so far! You have your very own instance of Midden running on a server somewhere and have it customized for your organization. Now lets use this thing for what it was meant for: describing data! To do that you will want to use the Midden Editor to describe your data, then download a `.midden` file (which is just a `.json` file) that contains your metadata, then save it along-side the dataset it describes.
+
+For more details on using the Midden Editor, reference [this page here](https://github.com/CafIncubator/Midden/wiki/Using-the-Midden-Editor).
