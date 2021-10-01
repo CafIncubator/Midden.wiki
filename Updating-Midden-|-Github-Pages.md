@@ -1,0 +1,3 @@
+... stub ...
+
+Guide for updating Midden web tools hosted within Github Pages. Basically, 'fetch upstream' button.
