@@ -1,0 +1,3 @@
+... stub ...
+
+Goes over accessing the editor, the required fields, other fields, downloading
