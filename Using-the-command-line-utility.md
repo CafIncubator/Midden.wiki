@@ -104,7 +104,7 @@ The following is an example of a `configuration.json` file that shows the requir
 
 #### Configure local or mounted directory
 
-Specify `LocalPath` to the top-most directory that contains your projects and datasets. Escape the backslashes.
+Specify `Path` to the top-most directory that contains your projects and datasets. Escape the backslashes.
 
 #### Configure Google Shared Drive
 
@@ -117,6 +117,12 @@ Follow this: [.NET quickstart](https://developers.google.com/drive/api/v3/quicks
 > **_NOTE:_** This is a stub.
 
 Follow this: [Acquire a token from Azure AD for authorizing requests from a client application](https://docs.microsoft.com/en-us/azure/storage/common/storage-auth-aad-app?tabs=dotnet)
+
+#### Configure Azure File Shares
+
+> **_NOTE:_** This is a stub.
+
+Get a SAS token with read/list permission to your File Share, specify (optional) Path to your top-level directory associated with your data store (no forward slash; "raw" not "/raw").
 
 ### setup
 
