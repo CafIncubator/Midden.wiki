@@ -38,7 +38,7 @@ Hey, you have done pretty well so far! You have your very own instance of Midden
 
 The MiddenCli is a command line interface that is (or will be) used for all sorts of admin-y tasks. Primarily, it is used to crawl through all of your organization's data stores (where the data are stored) and aggregate all of the metadata. MiddenCli is cross-platform so can be used on Windows, Mac, and Linux. 
 
-**You can download the OS-specific version from our releases page **(coming soon; find it in Public folder in Caf.Midden.Cli folder in repo for now).
+**You can download the latest OS-specific version from our [releases page](https://github.com/CafIncubator/Midden/releases)**.
 
 **A guide to using MiddenCli is [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility)**.
 
