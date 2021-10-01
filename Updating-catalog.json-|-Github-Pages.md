@@ -1,0 +1,3 @@
+... stub ...
+
+Details/guideline for using Github Pages to upload/replace a file (spoiler: catalog.json) in wwwroot, commit the changes, and wait for Actions to re-build the web tools.
