@@ -40,4 +40,14 @@ The MiddenCli is a command line interface that is (or will be) used for all sort
 
 **You can download the OS-specific version from our releases page **(coming soon; find it in Public folder in Caf.Midden.Cli folder in repo for now).
 
-**A guide to using the tool is [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility)**.
+**A guide to using MiddenCli is [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility)**.
+
+## 6. Update Midden Catalog with your metadata
+
+Remember that second user-defined file we mentioned so long ago (Step 3)? You already took care of the first (`app-config.json`), now it is time to tackle `catalog.json`. You generate the file using the `collate` command in `MiddenCli`. 
+
+More information about running `collate` can be found [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility#collate).
+
+Once you have a `catalog.json` file, you need to update the demo version of it in your instance of the Midden web tools. This can be done a lot of different ways depending on where you deployed your instance of the web tools and how you configured your `app-config.json`. 
+
+For a guide on updating `catalog.json` within Github Pages, see [here](https://github.com/CafIncubator/Midden/wiki/Updating-catalog.json-%7C-Github-Pages)
