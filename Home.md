@@ -22,8 +22,8 @@ A guide for installing the web tools using Github Pages can be found [here](http
 
 When first deployed, the Midden web tools are configured with demo information. Your organization do not want that. And you do not want that. So lets change it!
 
-The Midden web tools reference two user-generated files; app-config.json and catalog.json. The first, app-config.json, contains things like the name of your organization and pre-configured tags, spatial information (like your research fields), and data quality flags. The second, catalog.json, contains all of your metadata.
+The Midden web tools reference two user-generated files; `app-config.json` and `catalog.json`. The first, `app-config.json`, contains things like the name of your organization and pre-configured tags, spatial information (like your research fields), and data quality flags. The second, `catalog.json`, contains all of your metadata.
 
-Details of updating the app-config.json file using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Customizing-Midden).
+Details of updating the `app-config.json` file using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Customizing-Midden).
 
-We will discuss updating the catalog.json file in later steps.
+We will discuss updating the `catalog.json` file in later steps.
