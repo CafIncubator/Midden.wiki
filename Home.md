@@ -16,7 +16,7 @@ As explain in the [technical overview](https://github.com/CafIncubator/Midden/wi
 
 But you are in luck! There are a lot of free hosting services out there where you can deploy your very own instance of Midden. So far our users have been successful with Github Pages, Azure Static Web Apps, and a on-prem server.
 
-A guide for installing the web tools using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Installing-Midden-Github-Pages).
+**A guide for installing the web tools using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Installing-Midden-Github-Pages)**.
 
 ## 3. Configure the web tools
 
@@ -24,7 +24,7 @@ When first deployed, the Midden web tools are configured with demo information. 
 
 The Midden web tools reference two user-generated files; `app-config.json` and `catalog.json`. The first, `app-config.json`, contains things like the name of your organization and pre-configured tags, spatial information (like your research fields), and data quality flags. The second, `catalog.json`, contains all of your metadata.
 
-Details of updating the `app-config.json` file using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Customizing-Midden).
+**Details of updating the `app-config.json` file using Github Pages can be found [here](https://github.com/CafIncubator/Midden/wiki/Customizing-Midden)**.
 
 We will discuss updating the `catalog.json` file in later steps.
 
@@ -32,12 +32,12 @@ We will discuss updating the `catalog.json` file in later steps.
 
 Hey, you have done pretty well so far! You have your very own instance of Midden running on a server somewhere and have it customized for your organization. Now lets use this thing for what it was meant for: describing data! To do that you will want to use the Midden Editor to describe your data, then download a `.midden` file (which is just a `.json` file) that contains your metadata, then save it along-side the dataset it describes.
 
-For more details on using the Midden Editor, reference [this page here](https://github.com/CafIncubator/Midden/wiki/Using-the-Midden-Editor).
+**For more details on using the Midden Editor, reference [this page here](https://github.com/CafIncubator/Midden/wiki/Using-the-Midden-Editor)**.
 
 ## 5. Setup MiddenCli
 
 The MiddenCli is a command line interface that is (or will be) used for all sorts of admin-y tasks. Primarily, it is used to crawl through all of your organization's data stores (where the data are stored) and aggregate all of the metadata. MiddenCli is cross-platform so can be used on Windows, Mac, and Linux. 
 
-You can download the OS-specific version from our releases page (coming soon; find it in Public folder in Caf.Midden.Cli folder in repo for now).
+**You can download the OS-specific version from our releases page **(coming soon; find it in Public folder in Caf.Midden.Cli folder in repo for now).
 
-A guide to using the tool is [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility)
+**A guide to using the tool is [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility)**.
