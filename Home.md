@@ -46,8 +46,26 @@ The MiddenCli is a command line interface that is (or will be) used for all sort
 
 Remember that second user-defined file we mentioned so long ago (Step 3)? You already took care of the first (`app-config.json`), now it is time to tackle `catalog.json`. You generate the file using the `collate` command in `MiddenCli`. 
 
-**More information about running `collate` can be found [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility#collate)**.
+**More information about running `collate` to generate a `catalog.json` file can be found [here](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility#collate)**.
 
 Once you have a `catalog.json` file, you need to update the demo version of it in your instance of the Midden web tools. This can be done a lot of different ways depending on where you deployed your instance of the web tools and how you configured your `app-config.json`. 
 
 **For a guide on updating `catalog.json` within Github Pages, see [here](https://github.com/CafIncubator/Midden/wiki/Updating-catalog.json-%7C-Github-Pages)**.
+
+## 7. Stay on top of things
+
+Well look at fancy you. You did all of the steps! Now you just need to keep things updated. It's not too terrible. You basically do Step 6 every so often (or automate it... which has been done) to update Midden Catalog as new metadata are added to your data stores. For a breakdown though, it's basically this:
+
+1. Someone adds a dataset to a data store
+2. Someone uses the organization's Midden Editor to create metadata
+3. Someone saves the metadata file along-side the newly added dataset
+4. Someone/something runs `MiddenCli collate` to generate a `catalog.json` file
+5. Someone/something updates the `catalog.json` file that is referenced by the organization's Midden Catalog
+
+That's it!
+
+Actually, there is one more thing. You may want to keep your version of Midden up to date. New features and bug-fixes are constantly being addressed. 
+
+**For a guide on updating Midden see [here](https://github.com/CafIncubator/Midden/wiki/Updating-Midden)**.
+
+**For a guide on updating Midden hosted by Github Pages, see [here](https://github.com/CafIncubator/Midden/wiki/Updating-Midden-%7C-Github-Pages)**.
