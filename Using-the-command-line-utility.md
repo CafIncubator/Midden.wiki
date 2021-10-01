@@ -44,7 +44,7 @@ In order to aggregate .midden files (the metadata about your datasets), the `Dat
     > **_NOTE:_** For free Drive support (or any other cloud storage such as Dropbox or OneDrive), use the appropriate syncing software to create a local drive then specify a `LocalFileSystem`.
 
   - `AzureDataLakeGen2`: Azure Data Lake Gen2
-  - `AzureFiles`: (hopefully coming soon)
+  - `AzureFileShares`: Azure File Shares
 
 ## Commands
 
@@ -89,7 +89,14 @@ The following is an example of a `configuration.json` file that shows the requir
     {
       "Name": "LocalPath",
       "Type": "LocalFileSystem",
-      "LocalPath": "C:\\Path\\To\\Projects"
+      "Path": "C:\\Path\\To\\Projects"
+    },
+    {
+      "Name": "FileShare",
+      "Type": "AzureFileShares",
+      "Uri": "https://{account-name}.file.core.windows.net/{file-share-name}",
+      "Path": "",
+      "SharedAccessSignature": "{sas with read and list permission}"
     }
   ]
 }
