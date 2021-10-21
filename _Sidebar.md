@@ -1,5 +1,6 @@
 * [Best practices in data management](https://github.com/CafIncubator/Midden/wiki/Best-practices-in-data-management)
 * [Detailed overview of Midden](https://github.com/CafIncubator/Midden/wiki/Detailed-overview-of-Midden)
 * [Installing Midden](https://github.com/CafIncubator/Midden/wiki/Installing-Midden)
+** [Installing Midden](https://github.com/CafIncubator/Midden/wiki/Installing-Midden)
 * [Customizing Midden](https://github.com/CafIncubator/Midden/wiki/Customizing-Midden)
 * [Using the Command Line Utility](https://github.com/CafIncubator/Midden/wiki/Using-the-command-line-utility)
