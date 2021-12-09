@@ -1,74 +1,74 @@
-# Overview
+## Overview
 ... stub ...
 
 Goes over accessing the editor, the required fields, other fields, downloading
 
-# Metadata fields
+## Metadata fields
 
-## Basic
+### Basic
 
-### Zone
-
-### Name
-
-### Project
-
-### Description
-
-### Contacts
+#### Zone
 
 #### Name
 
-#### Email
+#### Project
 
-#### Role
+#### Description
+
+#### Contacts
+
+##### Name
+
+##### Email
+
+##### Role
   
-### Tags
+#### Tags
 
-## Variables
+### Variables
 
-### Name
+#### Name
 
-### Description
+#### Description
 
-### Units
+#### Units
 
-### Methods
+#### Methods
 
-### Quality Controls
+#### Quality Controls
+
+#### Processing
+
+#### Tags
+
+#### Height
+
+### Coverage
+
+#### Spatial Repeats
+
+#### Spatial Extent
+
+#### Temporal Resolution
+
+#### Temporal Extent
+
+### Structure
+
+#### File Format
+
+#### File Path Template
+
+#### File Path Description
+
+#### Dataset Structure
 
 ### Processing
 
-### Tags
+#### Methods
 
-### Height
+#### Derived Works
 
-## Coverage
+## Previewing your changes
 
-### Spatial Repeats
-
-### Spatial Extent
-
-### Temporal Resolution
-
-### Temporal Extent
-
-## Structure
-
-### File Format
-
-### File Path Template
-
-### File Path Description
-
-### Dataset Structure
-
-## Processing
-
-### Methods
-
-### Derived Works
-
-# Previewing your changes
-
-# Saving your metadata
+## Saving your metadata
