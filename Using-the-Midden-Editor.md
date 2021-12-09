@@ -1,6 +1,9 @@
+# Overview
 ... stub ...
 
 Goes over accessing the editor, the required fields, other fields, downloading
+
+# Metadata fields
 
 ## Basic
 
@@ -65,3 +68,7 @@ Goes over accessing the editor, the required fields, other fields, downloading
 ### Methods
 
 ### Derived Works
+
+# Previewing your changes
+
+# Saving your metadata
