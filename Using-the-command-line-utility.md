@@ -1,18 +1,18 @@
-## Overview
+# Overview
 
 Midden.Cli is a cross-platform command-line utility that runs on Windows, Mac, and Linux. The primary function of the tool is to aggregate all of the .midden files from various data stores and generate a catalog.json file that is used to populate the web tools (Catalog and Insights pages).
 
-## Downloading
+# Downloading
 
 The tool can be downloaded from Github [here](https://github.com/CafIncubator/Midden/tree/main/Caf.Midden.Cli/Publish). It can also be built by cloning this repository and running BUILD.bat in the Caf.Midden.Cli folder. 
 
 Generating an executable for a platform that is not currently supported can be done by editing the BUILD.bat file as well. See the documentation on [dotnet publish](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-publish) for more details.
 
-## Setup
+# Setup
 
 Midden.Cli does not need to be installed. It runs as a standalone executable. Simply place the `MiddenCli` file in a location that it can be executed.
 
-## Basic interaction
+# Basic interaction
 
 The simplest way to run `MiddenCli` is through a terminal such as Windows CMD, Windows Terminal, MacOS/Linux bash, etc. The tool works by calling the executable and specifying a command and associated options.
 
@@ -22,7 +22,7 @@ For example, the following shows the executable being called using Powershell wi
 > .\MiddenCli.exe -h
 ```
 
-## Configuration
+# Configuration
 
 Midden.Cli requires a configuration.json file at the same directory level as the `MiddenCli` executable for many of its functions. To generate this file run the `setup` command:
 
@@ -46,9 +46,9 @@ In order to aggregate .midden files (the metadata about your datasets), the `Dat
   - `AzureDataLakeGen2`: Azure Data Lake Gen2
   - `AzureFileShares`: Azure File Shares
 
-## Commands
+# Commands
 
-### collate
+## collate
 
 ```sh
 > .\MiddenCli.exe collate -h
@@ -102,29 +102,29 @@ The following is an example of a `configuration.json` file that shows the requir
 }
 ```
 
-#### Configure local or mounted directory
+### Configure local or mounted directory
 
 Specify `Path` to the top-most directory that contains your projects and datasets. Escape the backslashes.
 
-#### Configure Google Shared Drive
+### Configure Google Shared Drive
 
 > **_NOTE:_** This is a stub.
 
 Follow this: [.NET quickstart](https://developers.google.com/drive/api/v3/quickstart/dotnet)
 
-#### Configure Azure Data Lake Gen2
+### Configure Azure Data Lake Gen2
 
 > **_NOTE:_** This is a stub.
 
 Follow this: [Acquire a token from Azure AD for authorizing requests from a client application](https://docs.microsoft.com/en-us/azure/storage/common/storage-auth-aad-app?tabs=dotnet)
 
-#### Configure Azure File Shares
+### Configure Azure File Shares
 
 > **_NOTE:_** This is a stub.
 
 Get a SAS token with read/list permission to your File Share, specify (optional) Path to your top-level directory associated with your data store (no forward slash; "raw" not "/raw").
 
-### setup
+## setup
 
 ```sh
 ❯ .\MiddenCli.exe setup -h
@@ -138,4 +138,4 @@ Options:
   -?, -h, --help    Show help and usage information
 ```
 
-### {more actions to come; exporting catalog.json to other formats, maybe downloading files, etc.}
+## {more actions to come; exporting catalog.json to other formats, maybe downloading files, etc.}
