@@ -2,29 +2,29 @@
 
 Midden is designed to foster good data management practices. Although Midden can be customized in a way that these practices are not followed, there is an assumption that they are. Notably, the following are concepts used by Midden and understanding them can help groups better manage data.
 
-## Organization
+# Organization
 
 An organization is an loosely defined entity with similar governance, employees, funding, organizational structure, etc. It could be an academic lab, a research group, an interdisciplinary group based on a shared grant, and so on. Midden does not have a concept of “organization” _per se_ but it is assume the deployment of the tool functions to manage the data for the organization. 
 
-## Data Zones
+# Data Zones
 
 Data are grouped by similar maturity and access level. E.g., raw data that is accessible by data collectors and principal investigators is stored separately from cleaned data that can be shared with collaborators. This can be realized at an organization as a laboratory drive for output from analytic equipment (“raw zone”), cloud storage like Google Drive for exploration and data cleanup (“work zone”) and a relational database for cleaned and quality-controlled data (“production zone”).
 
 If organizations do not wish to utilize this practice, they can define a single data zone.
 
-## Projects
+# Projects
 
 It is assumed that every dataset belongs to a single project and each project is uniquely identified by its name. All datasets belonging to a single project are grouped within a top level project container (a folder, a blob container, related based on a foreign key in a database). 
 
-## Datasets
+# Datasets
 
 Datasets are groups of data with the same structure. If using a system with file hierarchy it is recommended that files for a dataset be stored inside a directory specific for that dataset. In practice this may be slightly redundant as a single file may reside within a dataset folder. However, doing this will allow versioning through naming files with a timestamp suffix and will allow datasets composed of multiple files (e.g. timeseries data or spatial data). If the structure of the data changes (adding a column, renaming a column) then a new dataset should be created – this practice aids in machine processing and reproducible science.
 
-## Data Stores
+# Data Stores
 
 The data storage system is referred to as a data store. Usually there is a close relationship between the data store and the data zone. 
 
-## Example
+# Example
 
 A group of scientists just landed a multi-million dollar grant. After their panic subsides they decide to get down to business. First, they wisely decide to figure out what they actually wrote in their data management plan. After a few meetings they decide to use two different systems; a suite of network attached storages (NAS) for individuals PIs/labs for raw data and a shared folder on Microsoft OneDrive for data that is ready for analysis. They define a series of projects corresponding to different research initiatives and give them unique names. As they collect data they create a folder in a given NAS with a descriptive name of the source of data. As they data are cleaned and, possible, merged, new datasets are created and loaded into a descriptive name in OneDrive.
 
