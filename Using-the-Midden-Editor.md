@@ -60,7 +60,7 @@ It is recommended that a dataset should contain at least a few tags. The value o
 
 > **_NOTE:_** Items in the dropdown menu are populated by the `tags` array in the `app-config.json` file. The default values for tags are from the ISO 19115 metadata standards and the EPA metadata standards.
 
-> **_BEST PRACTICE:_** Consistency in tag names is important for data discovery. It is recommended that organizations define their own tags in the `app-config.json` file to foster consistency.
+> **_BEST PRACTICE:_** Consistency in tag names is important for data discovery. It is recommended that organizations have custom tags with an `[Org]` prefix defined in the `app-config.json` file, where "Org" can be any short term that represents the organization.
 
 ## Variables
 
