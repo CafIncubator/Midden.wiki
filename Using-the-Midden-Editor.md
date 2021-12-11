@@ -54,6 +54,14 @@ The role of the contact person.
   
 ### Tags
 
+Tags (i.e. "labels", "hashtags") are used to make the dataset more discoverable. The "Catalog" supports browsing datasets by tags so users can find similar datasets that have the same tag.
+
+It is recommended that a dataset should contain at least a few tags. The value of the tags should be as consistent as possible.
+
+> **_NOTE:_** Items in the dropdown menu are populated by the `tags` array in the `app-config.json` file. The default values for tags are from the ISO 19115 metadata standards and the EPA metadata standards.
+
+> **_BEST PRACTICE:_** Consistency in tag names is important for data discovery. It is recommended that organizations define their own tags in the `app-config.json` file to foster consistency.
+
 ## Variables
 
 ### Name
