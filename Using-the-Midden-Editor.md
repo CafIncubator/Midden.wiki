@@ -30,13 +30,27 @@ The name of the [project](https://github.com/CafIncubator/Midden/wiki/Best-pract
 
 ### Description
 
+A description of the dataset. Can be short, but should include enough information for a data user to understand the basic origin and purpose of the data. 
+
+> **_BEST PRACTICE:_** If the metadata is updated, a timestamp and description of the update should be included here. For example: "2021-03-03: Added variable definitions"
+
 ### Contacts
+
+Contact information for contributors to the dataset. Because Midden protects the data itself by not providing download links, the contact information here is important for potential data-users to start a conversation about access.
 
 #### Name
 
+The name of the contact person.
+
 #### Email
 
+The email address of the contact person.
+
 #### Role
+
+The role of the contact person.
+
+> **_NOTE:_** Items in the dropdown menu are populated by the `roles` array in the `app-config.json` file. The default values for roles are from the ISO 19115 metadata standard as described here <https://wiki.esipfed.org/ISO_19115-3_Codelists#CI_RoleCode>
   
 ### Tags
 
