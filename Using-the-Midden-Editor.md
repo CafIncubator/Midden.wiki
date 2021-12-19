@@ -118,9 +118,11 @@ The number of locations of repeated measurements that are represented in the dat
 
 The area at which the data were collected or represent. This should be represented as valid GeoJSON; point, line, polygon.
 
+> **_NOTE:_** Items in the dropdown menu are populated by the `geometries` array in the `app-config.json` file.
+
 > **_BEST PRACTICE:_** Although any polygon is valid, it is recommended that a bounding box be used instead of a complex polygon. The reason for this is to reduce the file-size of the generated metadata.
 
-> **_NOTE:__** Until we add our own map tool, we recommend using the online tool <https://geojson.io> to obtain valid GeoJSON. Copy the `geometry` object, starting with the opened angle bracket: "`{`" and include everything until the closing angle bracket: "`}`". E.g.: `{"type":"Polygon","coordinates":[[[...]]]}`
+> **_NOTE:_** Until Midden has an embedded map tool, consider using the online tool <https://geojson.io> to obtain valid GeoJSON. Copy the `geometry` object, starting with the opened angle bracket: "`{`" and include everything until the closing angle bracket: "`}`". E.g.: `{"type":"Polygon","coordinates":[[[...]]]}`
 
 ### Temporal Resolution
 
@@ -136,13 +138,25 @@ The starting and ending dates that contain the time the data were collected.
 
 ## Structure
 
+Use these fields to specify the structure of the dataset to aid in machine-readability. Ideally, a consumer of the metadata should have enough information to read the dataset without any further exploration (e.g. a person can write a script to download the data).
+
 ### File Format
+
+The format that the data are stored in. This could be a file extension (e.g. `.json`, `.txt`, `.jpg`), general category (e.g. `tabular`, `image`, `time-series`), or some standard (e.g. MIME types: `text/csv`, `image/gif`, `application/java-archive`).
 
 ### File Path Template
 
+A description of the directory and file structure within the dataset folder, if applicable. For example, this can be used to describe a dataset comprised of time-series files generated every hour and separated into monthly folders: `{YYYY-MM}/{DD}T{HH}:{MM}_{Variable}.csv`
+
 ### File Path Description
 
+A description of the file path template where each variable is described. E.g. "`{YYYY-MM} is the four digit year (YYYY) and two digit month (MM) that data were collected...`.
+
 ### Dataset Structure
+
+A category tag that broadly indicates how the data are structured. 
+
+> **_NOTE:_** Items in the dropdown menu are populated by the `datasetStructures` array in the `app-config.json` file. The default values, `Single` and `Multiple` are used to represent a dataset containing multiple files of different versions of the dataset and a dataset comprised of multiple files that can be aggregated together, respectively.
 
 ## Processing
 
