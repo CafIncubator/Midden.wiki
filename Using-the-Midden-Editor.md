@@ -160,9 +160,17 @@ A category tag that broadly indicates how the data are structured.
 
 ## Processing
 
+These fields are used to describe how the dataset was created and any associated products.
+
 ### Methods
 
+The methods used to generate the dataset. Depending upon scope, this could include field methods, data processing, data pipelines, and so on.
+
 ### Derived Works
+
+This is used to indicate related products that use the dataset; published papers, presentations, decision support tools, etc.
+
+> **_NOTE:_** There are plans to include a field that will detail a dataset that the current dataset was derived from. This will allow the potential of a dependency graph to be generated from these metadata.
 
 # Previewing your changes
 
