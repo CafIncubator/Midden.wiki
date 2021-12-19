@@ -146,7 +146,7 @@ The format that the data are stored in. This could be a file extension (e.g. `.j
 
 ### File Path Template
 
-A description of the directory and file structure within the dataset folder, if applicable. For example, this can be used to describe a dataset comprised of time-series files generated every hour and separated into monthly folders: `{YYYY-MM}/{DD}T{HH}:{MM}_{Variable}.csv`
+A description of the directory and file structure within the dataset folder, if applicable. For example, this can be used to describe a dataset comprised of time-series files generated every hour and separated into monthly folders: `{YYYY-MM}/{DD}T{hh}:{mm}_{VariableName}.csv`
 
 ### File Path Description
 
