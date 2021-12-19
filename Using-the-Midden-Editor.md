@@ -64,21 +64,47 @@ It is recommended that a dataset should contain at least a few tags. The value o
 
 ## Variables
 
+This represents the variables within the dataset; the data dictionary. 
+
 ### Name
+
+The name of the variable (e.g. a column header in a csv file or a field name in a shapefile/geojson). 
+
+> **_BEST PRACTICE:_** Some datasets, such as Excel Workbooks, have nested data structures where variable names may be spread across different Worksheets. To aid in specifying such names, the use of a forward slash "`/`" can be used: e.g. `worksheet1/myVariable`.
 
 ### Description
 
+The description of the variable; should include any coded values, expected types, ranges, etc. Also describes formats (e.g. ISO 8601 dates) and meaning of qualitative values (if units do not apply).
+
 ### Units
+
+The units of the variable, if applicable
 
 ### Methods
 
+A list of method details that are specific to the variable; sensors, analytic equipment, etc. 
+
 ### Quality Controls
+
+A list of quality control checks that have been applied to the variable. These are intended to be general categories of checks that can be used to filter variables when searching for certain quality. Specific details of the quality control checks can be described in the methods field.
+
+> **_NOTE:_** Items in the dropdown menu are populated by the `qualityControlTags` array in the `app-config.json` file. The default values are those used by the Cook Agronomy Farm LTAR site, as described here: <https://docs.google.com/document/d/1ufsDxVAh0E_PTHp-uGKmPzok3adPvPEYbxuFp5A8Uds>
 
 ### Processing
 
+Indication of the origin of the value. Similar to the Quality Control tag, this is intended to be a general category used to filter variables when searching for a certain level of processing (e.g. raw data vs modeled data). Details of the processing should be defined in the methods field.
+
+> **_NOTE:_** Items in the dropdown menu are populated by the `processingLevels` array in the `app-config.json` file. The default values are those used by the Cook Agronomy Farm LTAR site, as described here: <https://docs.google.com/document/d/1ufsDxVAh0E_PTHp-uGKmPzok3adPvPEYbxuFp5A8Uds>
+
 ### Tags
 
+A list of tags specific to each variable.
+
+> **_BEST PRACTICE:_** Any controlled terms that can be used as an analog to the variable name can be specified here. 
+
 ### Height
+
+The height of the measurement respective to the ground; positive indicates above ground, negative indicates below ground
 
 ## Coverage
 
