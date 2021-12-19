@@ -64,7 +64,7 @@ It is recommended that a dataset should contain at least a few tags. The value o
 
 ## Variables
 
-This represents the variables within the dataset; the data dictionary. 
+This represents the variables within the dataset; i.e. the data dictionary. 
 
 ### Name
 
@@ -108,13 +108,31 @@ The height of the measurement respective to the ground; positive indicates above
 
 ## Coverage
 
+These variables are used to specify the spatial and temporal coverage of the dataset.
+
 ### Spatial Repeats
+
+The number of locations of repeated measurements that are represented in the dataset. For example, a dataset that contains soil temperature measurements at five different locations buried at 5 different depths would have a spatial repeats value of 25.
 
 ### Spatial Extent
 
+The area at which the data were collected or represent. This should be represented as valid GeoJSON; point, line, polygon.
+
+> **_BEST PRACTICE:_** Although any polygon is valid, it is recommended that a bounding box be used instead of a complex polygon. The reason for this is to reduce the file-size of the generated metadata.
+
+> **_NOTE:__** Until we add our own map tool, we recommend using the online tool <https://geojson.io> to obtain valid GeoJSON. Copy the `geometry` object, starting with the opened angle bracket: "`{`" and include everything until the closing angle bracket: "`}`". E.g.: `{"type":"Polygon","coordinates":[[[...]]]}`
+
 ### Temporal Resolution
 
+The frequency at which the variables of the dataset were measured. Air temperature measured every 15 minutes may have the value of `15 min`. A dataset that contains plant community survey data taken annually may have a value of `1 year` or `annually`.
+
+> **_BEST PRACTICE:_** Be consistent with how temporal resolution is defined to make it more machine readable: e.g. choose between using `1 year` or `annually` and do not mix them.
+
 ### Temporal Extent
+
+The starting and ending dates that contain the time the data were collected. 
+
+> **_BEST PRACTICE:_** Consider using the ISO 8601 format for time-intervals: e.g. `1997-07-16/1997-07-17` corresponds to a time-period starting on July 16, 1997, and ending on July 17, 1997.
 
 ## Structure
 
