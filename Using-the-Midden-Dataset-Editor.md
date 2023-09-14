@@ -1,16 +1,30 @@
 # Overview
 
-Metadata is the heart of Midden and the tool to create the metadata is the Dataset Editor. 
+Metadata is the heart of Midden and the tools to create metadata are the Dataset Editor and the Project Editor. The Dataset Editor is covered here.
 
 > **_NOTE:_** The Dataset Editor can be accessed through the browser by going to: {your midden address}/editor/dataset. For example, if you deployed using Github Pages using your Organization called "TheRads" then the address will be: `https://therads.github.io/Midden/editor/dataset`.
 
-... incomplete ...
+Midden is designed to allow the creation of metadata early in the data lifecycle. In this vein there are few required fields. Similarly, although Midden is designed to foster good data management practices, there is a preference on flexibility and agility over rigid convention. This is all to say that there are responsibilities placed on the metadata creators. The quality of the resultant data catalog will depend heavily on the thought that is put into the metadata. 
+
+**Midden is not opinionated, but it should be used in an opinionated way.**
+
+The whole purpose of the Dataset Editor is to create a file that describes a dataset.
+
+# Workflow
+
+Basically, a person uses the Dataset Editor to describe a dataset, downloads a `.midden` file, and places the file alongside the dataset.
+
+1. Create a new metadata file by clicking the "New" button or edit existing metadata by clicking the "Upload" or clicking "Edit" while viewing a dataset
+2. Edit the metadata fields (see "Metadata fields" below for details)
+3. Review the information by clicking "Preview"
+4. Download the `.midden` file by clicking "Download"
+5. Move the downloaded `.midden` file to the location where the associated dataset is saved
 
 # Metadata fields
 
 ## Basic
 
-This sections contains essential information pertaining to the described dataset. Metadata is considered adequate if these fields are completed.
+This section contains essential information pertaining to the described dataset. Metadata is considered adequate if these fields are completed.
 
 ### Zone
 
