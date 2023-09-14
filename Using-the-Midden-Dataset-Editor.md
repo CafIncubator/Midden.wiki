@@ -1,8 +1,8 @@
 # Overview
 
-Metadata is the heart of Midden and the tool to create the metadata is the Editor. 
+Metadata is the heart of Midden and the tool to create the metadata is the Dataset Editor. 
 
-> **_NOTE:_** The Editor can be accessed through the browser by going to: {your midden address}/editor. For example, if you deployed using Github Pages using your Organization called "TheRads" then the address will be: `https://therads.github.io/Midden/editor`.
+> **_NOTE:_** The Dataset Editor can be accessed through the browser by going to: {your midden address}/editor/dataset. For example, if you deployed using Github Pages using your Organization called "TheRads" then the address will be: `https://therads.github.io/Midden/editor/dataset`.
 
 ... incomplete ...
 
