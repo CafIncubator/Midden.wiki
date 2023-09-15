@@ -197,9 +197,3 @@ This is used to specify datasets that this dataset was derived from. Values are 
 ### Derived Works
 
 This is used to indicate related products that use the dataset; published papers, presentations, decision support tools, etc.
-
-# Previewing your changes
-
-# Saving your metadata
-
-# Loading metadata
