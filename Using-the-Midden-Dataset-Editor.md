@@ -110,6 +110,12 @@ Indication of the origin of the value. Similar to the Quality Control tag, this 
 
 > **_NOTE:_** Items in the dropdown menu are populated by the `processingLevels` array in the `app-config.json` file. The default values are those used by the Cook Agronomy Farm LTAR site, as described here: <https://docs.google.com/document/d/1ufsDxVAh0E_PTHp-uGKmPzok3adPvPEYbxuFp5A8Uds>
 
+### Type
+
+This provides additional filtering ability and further context to the variable. Examples based on statistical fields are "discrete", "continuous", "nominal", etc.
+
+> **_NOTE:_** Items in the dropdown menu are populated by the `variableType` array in the `app-config.json` file. The default values are those used by the Cook Agronomy Farm LTAR site and are loosely based on definitions in dimensional modeling. A "dimension" describes the "who, what, where, when, why, and how". A "metric" is a measurement (quantitative or, stretching the formal definition, nominal/ordinal).
+
 ### Tags
 
 A list of tags specific to each variable.
@@ -118,7 +124,9 @@ A list of tags specific to each variable.
 
 ### Height
 
-The height of the measurement respective to the ground; positive indicates above ground, negative indicates below ground
+The height of the measurement respective to the ground; positive indicates above ground, negative indicates below ground.
+
+> **_NOTE:_** This is deprecated and will likely not be used in future versions of Midden
 
 ## Coverage
 
@@ -180,11 +188,15 @@ These fields are used to describe how the dataset was created and any associated
 
 The methods used to generate the dataset. Depending upon scope, this could include field methods, data processing, data pipelines, and so on.
 
+### Parent Datasets
+
+This is used to specify datasets that this dataset was derived from. Values are expected to be linked resources (URL/DOI) but a citation or reference is fine. This field is important for documenting data lineage.
+
+> **_NOTE_**: Listing the full URL of metadata in your Midden catalog is encouraged and may be formally supported in the future (perhaps a visualization of the dependency graph??)
+
 ### Derived Works
 
 This is used to indicate related products that use the dataset; published papers, presentations, decision support tools, etc.
-
-> **_NOTE:_** There are plans to include a field that will detail a dataset that the current dataset was derived from. This will allow the potential of a dependency graph to be generated from these metadata.
 
 # Previewing your changes
 
